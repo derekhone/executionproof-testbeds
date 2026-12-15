@@ -1,5 +1,11 @@
 > **Repository Role:** Preregistered Experiment Series — ExecutionProof Authorization Boundaries · Part of the [Remnant Fieldworks](https://remnantfieldworks.com) research and product ecosystem
 
+### Research update · December 15, 2026
+
+[RF-PUB-002, the December research record](https://github.com/derekhone/derekhone/tree/bfae6816f4ffcf3ec71158e8e6fc15a3d4c86932/research/RF-PUB-002) includes an [index by study ID](https://github.com/derekhone/derekhone/blob/bfae6816f4ffcf3ec71158e8e6fc15a3d4c86932/research/RF-PUB-002/historical-study-index.csv) and a summary of synthetic payment, withdrawal and recovery tests. The report distinguishes application evidence from local simulations and preserves the remaining limitations.
+
+The aggregate counts below describe earlier snapshots. For a specific finding, cite its study and review the [November correction](CORPUS_ERRATUM_2026-11-17b.md). The linked report and tables retain their own terms. This notice changes no study result or license.
+
 ### Reference vs. Production
 
 This repository publishes research/reference material or public integration interfaces; its specific scope is below. It does not ship RF's private production backend. Experimental behavior, fixture policies, local/test keys and published results apply only to the identified implementation and stated conditions. Do not use public test keys as production trust roots or treat fixture conformance as proof of production security. This notice does not change existing licenses, results, preregistrations or preserved failures.
