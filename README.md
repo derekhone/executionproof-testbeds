@@ -1,5 +1,8 @@
 > **Repository Role:** Preregistered Experiment Series — ExecutionProof Authorization Boundaries · Part of the [Remnant Fieldworks](https://remnantfieldworks.com) research and product ecosystem
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/executionproof-testbeds/tree/b58020e3e54a09b0c65b3dea3759ce58168c0062) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 ### Research update · December 15, 2026
 
 [RF-PUB-002, the December research record](https://github.com/derekhone/derekhone/tree/bfae6816f4ffcf3ec71158e8e6fc15a3d4c86932/research/RF-PUB-002) includes an [index by study ID](https://github.com/derekhone/derekhone/blob/bfae6816f4ffcf3ec71158e8e6fc15a3d4c86932/research/RF-PUB-002/historical-study-index.csv) and a summary of synthetic payment, withdrawal and recovery tests. The report distinguishes application evidence from local simulations and preserves the remaining limitations.
@@ -129,11 +132,11 @@ Every experiment can be re-run on a free IBM Quantum open-plan account. Requirem
 
 ## License
 
-Code and data released under the license in [`LICENSE`](LICENSE). Dataset also archived under CC BY 4.0 on Zenodo.
+The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material. Individual Zenodo deposits retain their own published terms.
 
 ### License scope map
 
-- Root LICENSE: MIT for material within its applicable scope.
-- executionproof-pq-verification-pack/LICENSE: expressly overrides root MIT inside that directory with reviewer-use terms. Its associated Zenodo terms are separately stated as CC BY-NC-ND 4.0. Those notices are unchanged.
+- Previously MIT-licensed materials retain that license, including the original ARK-493 through ARK-498 testbed and the frozen CUDA-EP-001 package. The MIT text in [LICENSE](LICENSE) applies to previously covered material.
+- The [post-quantum verification pack](executionproof-pq-verification-pack/LICENSE) retains its separate reviewer-use terms. Its associated Zenodo terms are separately stated as CC BY-NC-ND 4.0. Those notices are unchanged.
 - Experiment-specific document/data and third-party notices retain their stated scope. Do not infer one uniform license across the collection.
 - This map does not license absent private implementations or alter historical grants, experiments, failures or releases.

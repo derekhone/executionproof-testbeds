@@ -77,5 +77,4 @@ microsecond testbed (ARK-483–492).
 
 ## License
 
-Code and data released under the repository [`LICENSE`](../LICENSE). Dataset also
-archived under CC BY 4.0 on Zenodo.
+The [published ARK-493 through ARK-498 code and data](https://github.com/derekhone/executionproof-testbeds/tree/b58020e3e54a09b0c65b3dea3759ce58168c0062/ark-493-498) retain their MIT terms. The dataset archive is described here as CC BY 4.0. Consult the specific deposit for its terms. The [repository notice](../LICENSE) covers new RF-owned additions.
